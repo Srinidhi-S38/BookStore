@@ -1,0 +1,133 @@
+# 📚 Book Store Management System
+
+A full-stack **MERN (MongoDB, Express.js, React.js, Node.js)** web application for managing an online bookstore. The platform enables users to browse books, search by category, manage their shopping cart, place orders, and securely authenticate their accounts. It also includes an admin dashboard for managing books, users, and customer orders.
+
+## 🚀 Features
+
+### User Features
+
+* User registration and login with JWT authentication
+* Browse all available books
+* Search and filter books by title, author, or category
+* View detailed book information
+* Add and remove books from the shopping cart
+* Place and track orders
+* Responsive design for desktop and mobile devices
+
+### Admin Features
+
+* Secure admin authentication
+* Add new books
+* Edit existing book details
+* Delete books
+* Manage customer orders
+* Manage registered users
+* Dashboard with bookstore statistics
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React.js
+* React Router
+* Axios
+* CSS / Tailwind CSS (depending on your implementation)
+
+### Backend
+
+* Node.js
+* Express.js
+* MongoDB Atlas
+* Mongoose
+* JWT Authentication
+* bcrypt.js
+
+## 📂 Project Structure
+
+```
+book-store/
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   └── server.js
+│
+├── frontend/
+│   ├── src/
+│   │   ├── admin/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── App.jsx
+│   └── package.json
+│
+└── README.md
+```
+
+## ⚙️ Installation
+
+### Clone the repository
+
+```bash
+git clone <repository-url>
+cd book-store
+```
+
+### Backend Setup
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+### Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+## 🌐 Environment Variables
+
+Create a `.env` file inside the backend folder.
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+NODE_ENV=development
+```
+
+## 📌 API Features
+
+* Authentication APIs
+* Book CRUD APIs
+* User APIs
+* Cart APIs
+* Order APIs
+* Admin APIs
+
+## 🔒 Security
+
+* JWT Authentication
+* Password hashing using bcrypt
+* Protected routes
+* Input validation
+* Environment variable configuration
+
+## 📈 Future Enhancements
+
+* Online payment integration
+* Wishlist functionality
+* Product reviews and ratings
+* Email notifications
+* Inventory management
+* Recommendation system
+
+## 👨‍💻 Author
+
+Developed as a Full Stack MERN project for learning and academic purposes.
